@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Unidad 4</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&family=Paytone+One&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+
+    body{
+      background-color: #f4f7fb;
+      font-family: 'Outfit', sans-serif;
+    }
+
+    h1{
+      font-family: 'Paytone One', sans-serif;
+      color: white;
+    }
+
+    h2,h3,h4{
+      font-family: 'Outfit', sans-serif;
+      font-weight: 600;
+    }
+
+    .encabezado{
+      background: linear-gradient(135deg,#E69739,#EDAF64);
+      color: white;
+      padding: 40px;
+      border-radius: 0px 0px 25px 25px;
+      margin-bottom: 40px;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .card{
+      border: none;
+      border-radius: 15px;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+      margin-bottom: 25px;
+    }
+
+    .card:hover{
+      transform: translateY(-5px);
+    }
+
+    .card-body{
+      padding: 25px;
+    }
+
+    .btn-evidencia{
+      background-color: #E69739;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 10px;
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .btn-evidencia:hover{
+      background-color: #B21E10;
+      color: white;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+    <div class="container">
+
+      <a class="navbar-brand" href="#">
+        Unidad 4
+      </a>
+
+      <div>
+
+        <a href="index.html" class="btn btn-outline-light btn-sm">
+          Regresar al inicio
+        </a>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+  <header class="encabezado text-center">
+
+    <h1>Instituto Tecnológico de Saltillo</h1>
+
+    <h2 class="mt-4">Computo en la Nube</h2>
+
+    <h2>Unidad 4</h2>
+
+    <h3>Seguridad</h3>
+
+    <p class="mt-3">
+      Portafolio de evidencias de la materia de Computo en la Nube
+    </p>
+
+  </header>
+
+  <div class="container">
+    <!-- Actividad 4.1 -->
+    <section id="actividad4.1" class="my-5">
+      <div class="card">
+        <div class="card-header bg-primary text-white">
+          Actividad 4.1 Practica de seguridad informatica escalada de privilegios
+        </div>
+        <div class="card-body">
+          <p><strong>Descripción:</strong> Se realizó una práctica de seguridad informática enfocada en la escalada de privilegios dentro de un sistema Linux. El ejercicio consistió en crear un usuario con permisos limitados y aprovechar una configuración insegura en el archivo sudoers que permitía ejecutar el editor de texto nano como root sin contraseña. Con esto se demostró cómo un atacante puede modificar archivos críticos del sistema, como passwd, para obtener acceso total. Finalmente, se revisaron las medidas de mitigación y buenas prácticas para evitar este tipo de vulnerabilidades.</p>
+          <p><strong>Resultado:</strong> Se obtuvo un documento en PDF con la evidencia de la práctica, mostrando el proceso de identificación, explotación y corrección de la vulnerabilidad. Este resultado permitió reforzar el aprendizaje sobre la importancia de configurar correctamente los permisos en Linux y aplicar buenas prácticas de seguridad para prevenir ataques de escalada de privilegios.</p>
+          <a href="documentos/Actividad4.1_LinuxSudo_ArelyArenas.pdf" class="btn-evidencia">
+            Ver Evidencia
+          </a>
+
+
+          <div class="text-center">
+
+            <img src="img/actividad4.1.png"
+            class="img-fluid rounded shadow mb-3"
+            alt="Vista previa actividad 4.1"
+            style="width: 300px;">
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+    <!-- Actividad 4.2 -->
+    <section id="actividad4.2" class="my-5">
+      <div class="card">
+        <div class="card-header bg-success text-white">
+          Actividad 4.2 Demostrar la inyeccion SQL
+        </div>
+        <div class="card-body">
+          <p><strong>Descripción:</strong> Se realizó una práctica de seguridad informática enfocada en la vulnerabilidad de inyección SQL. El ejercicio consistió en analizar un sistema con un campo de contraseña en blanco que permitía ejecutar consultas SQL maliciosas. Se probó cómo un atacante puede aprovechar esta falla para acceder a información sensible o incluso obtener control del sistema. También se revisaron las medidas de prevención como la validación de entradas, el uso de consultas preparadas y la correcta configuración de la base de datos.</p>
+          <p><strong>Resultado:</strong> Se obtuvo un documento en PDF con la evidencia de la práctica, mostrando el proceso de explotación de la vulnerabilidad y las recomendaciones para mitigarla, pude reforzar el aprendizaje sobre la importancia de proteger las aplicaciones contra ataques de inyección SQL y aplicar buenas prácticas de seguridad en el desarrollo de sistemas.</p>
+          <a href="documentos/T_4.2_InyeccionSQL_ArelyA.pdf" class="btn-evidencia">
+            Ver Evidencia
+          </a>
+
+
+          <div class="text-center">
+
+            <img src="img/actividad4.2.png"
+            class="img-fluid rounded shadow mb-3"
+            alt="Vista previa actividad 4.2"
+            style="width: 300px;">
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+    <!-- Actividad 4.3 -->
+    <section id="actividad4.3" class="my-5">
+      <div class="card">
+        <div class="card-header bg-warning text-white">
+          Actividad 4.3 Seguridad (hardening) en servidor web Apache 2
+        </div>
+        <div class="card-body">
+          <p><strong>Descripción:</strong> Se realizó una práctica de seguridad enfocada en aplicar técnicas de hardening al servidor web Apache2. El ejercicio consistió en revisar y modificar configuraciones para reducir vulnerabilidades, como deshabilitar módulos innecesarios, ocultar la versión del servidor, restringir accesos mediante permisos adecuados, configurar reglas en el archivo .htaccess y reforzar la seguridad con un firewall. También se analizaron buenas prácticas de administración para mantener el servidor actualizado y protegido.</p>
+          <p><strong>Resultado:</strong>Se obtuvo un documento en PDF con la evidencia de los cambios realizados en la configuración de Apache2, mostrando cómo se aplicaron las medidas de seguridad, con esto se reforzo el aprendizaje sobre la importancia del hardening en servidores web y cómo estas acciones ayudan a prevenir ataques y mantener un entorno más seguro.</p>
+          <a href="documentos/T_4.3 Seguridad(Hardening)_Arely A.pdf" class="btn-evidencia">
+            Ver Evidencia
+          </a>
+
+
+          <div class="text-center">
+
+            <img src="img/actividad4.3.png"
+            class="img-fluid rounded shadow mb-3"
+            alt="Vista previa actividad 4.3"
+            style="width: 300px;">
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+    <!-- Actividad 4.5 -->
+    <section id="actividad4.5" class="my-5">
+      <div class="card">
+        <div class="card-header bg-light text-dark">
+          Actividad 4.5 Comandos Dorks de Google
+        </div>
+        <div class="card-body">
+          <p><strong>Descripción:</strong> Se realizó una práctica de seguridad informática utilizando comandos Google Dorks para identificar información sensible expuesta en la web. Se exploraron diferentes operadores de búsqueda avanzada como filetype:, intitle:, inurl: y site: para localizar documentos, configuraciones o accesos que podrían representar riesgos de seguridad si no están protegidos adecuadamente.</p>
+          <p><strong>Resultado:</strong> Se obtuvo un documento en PDF con ejemplos de búsquedas realizadas y los resultados obtenidos, mostrando cómo los Google Dorks pueden ser usados tanto por administradores para detectar vulnerabilidades como por atacantes para explotarlas.</p>
+          <a href="documentos/Actividad4.5_ArelyMariscal.pdf"class="btn-evidencia">
+            Ver Evidencia
+          </a>
+
+
+          <div class="text-center">
+
+            <img src="img/actividad4.5.png"
+            class="img-fluid rounded shadow mb-3"
+            alt="Vista previa actividad 4.5"
+            style="width: 300px;">
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+    <!-- Actividad 4.6 -->
+    <section id="actividad4.6" class="my-5">
+      <div class="card">
+        <div class="card-header bg-primary text-white">
+          Actividad 4.6 Lluvia de conceptos de los aspectos de la ciberseguridad en la nube
+        </div>
+        <div class="card-body">
+          <p><strong>Descripción:</strong> Despues de ver los diferentes temas relacionados con los conceptos de lo que se refiere la ciberseguridad en la nube, entre todo el grupo realizamos una lluvia de ideas con palabras qreferentes a este tema</p>
+          <p><strong>Resultado:</strong> Fotografia del pizzarron de clases con una lista de palabras o frases que se relacionan con los conceptos vistos en clase sobre ciberseguridad en la nube</p>
+          <img src="documentos/4.6_Lluvia de ideas.jpeg" class="img-fluid rounded" alt="Lluvia de ideas">
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+    <!-- Actividad 4.7 -->
+    <section id="actividad4.7" class="my-5">
+      <div class="card">
+        <div class="card-header bg-success text-white">
+          Actividad 4.7 Encontrar la contraseña (overthewire)
+        </div>
+        <div class="card-body">
+          <p><strong>Descripción:</strong> Se realizó una práctica en la plataforma Overthewire, específicamente en el reto Bandit, para aprender técnicas básicas de seguridad y administración en Linux. La actividad consistió en conectarse vía SSH a un servidor remoto y resolver distintos niveles que requerían el uso de comandos como ls, cat, find, grep, strings, tar, gzip y ssh. Cada nivel planteaba un escenario donde era necesario encontrar la contraseña para acceder al siguiente, reforzando el uso de la terminal y la lógica de búsqueda de información en archivos y directorios.</p>
+          <p><strong>Resultado:</strong> Se obtuvo un documento en PDF con capturas de pantalla y explicación de los pasos realizados en cada nivel practica para reforzar el aprendizaje práctico sobre el manejo de comandos en Linux, el acceso remoto mediante SSH y la importancia de conocer técnicas básicas de seguridad que pueden ser utilizadas tanto para administración como para pruebas de penetración.</p>
+          <a href="documentos/"
+          class="btn-evidencia">
+            Ver Evidencia
+          </a>
+
+
+          <div class="text-center">
+
+            <img src="img/actividad4.7.png"
+            class="img-fluid rounded shadow mb-3"
+            alt="Vista previa actividad 4.7"
+            style="width: 300px;">
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+    <!-- Actividad 4.8 -->
+    <section id="actividad4.8" class="my-5">
+      <div class="card">
+        <div class="card-header bg-warning text-white">
+          Actividad 4.8 Amenazar y Riesgos en Computo en la nube
+        </div>
+        <div class="card-body">
+          <p><strong>Descripción:</strong> Se elaboró una síntesis sobre las principales amenazas y riesgos que existen en el cómputo en la nube. Se revisaron aspectos como la pérdida de datos, accesos no autorizados, vulnerabilidades en aplicaciones, ataques de denegación de servicio (DDoS), problemas de disponibilidad, así como riesgos relacionados con la privacidad y el cumplimiento de normativas. También se analizaron medidas de prevención como el cifrado, la autenticación multifactor y las políticas de respaldo.</p>
+          <p><strong>Resultado:</strong> Se obtuvo un documento en PDF con la síntesis organizada en apartados que explican cada amenaza y riesgo, junto con las posibles medidas de mitigación.</p>
+          <a href="documentos/T_4.8Sintesis_ArelyA.pdf"class="btn-evidencia">
+            Ver Evidencia
+          </a>
+
+
+          <div class="text-center">
+
+            <img src="img/actividad4.8.png"
+            class="img-fluid rounded shadow mb-3"
+            alt="Vista previa actividad 4.8"
+            style="width: 300px;">
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+    <!-- Actividad 4.9 -->
+    <section id="actividad4.9" class="my-5">
+      <div class="card">
+        <div class="card-header bg-primary text-white">
+          Actividad 4.9 Politicas de Ciberseguridad en CN
+        </div>
+        <div class="card-body">
+          <p><strong>Descripción:</strong> Se revisó el documento “Políticas de ciberseguridad en CN” para analizar las principales medidas que deben aplicarse en entornos de cómputo en la nube. La práctica consistió en identificar políticas relacionadas con la protección de datos, gestión de accesos, cumplimiento normativo, monitoreo de actividades y respuesta ante incidentes. También se discutió la importancia de establecer lineamientos claros para usuarios y administradores, con el fin de reducir riesgos y garantizar la disponibilidad y seguridad de los servicios en la nube.</p>
+          <p><strong>Resultado:</strong> Se obtuvo un documento en PDF con la síntesis de las políticas más relevantes, organizadas en apartados que explican su aplicación práctica. </p>
+          <a href="documentos/4.9Politicas de ciberseguridad_ArelyA.pdf" class="btn-evidencia">
+            Ver Evidencia
+          </a>
+
+
+          <div class="text-center">
+
+            <img src="img/actividad4.9.png"
+            class="img-fluid rounded shadow mb-3"
+            alt="Vista previa actividad 4.9"
+            style="width: 300px;">
+
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <div class="container">
+    <!-- Actividad 4.10 -->
+    <section id="actividad4.10" class="my-5">
+      <div class="card">
+        <div class="card-header bg-success text-white">
+          Actividad 4.10 Analisis de trafico de red con Wireshark para la prevencion de ataques
+        </div>
+        <div class="card-body">
+          <p><strong>Descripción:</strong>Se realizó una práctica de seguridad informática utilizando la herramienta Wireshark para analizar el tráfico de red. El ejercicio consistió en capturar paquetes de comunicación y revisar protocolos como TCP, UDP, HTTP y DNS. Se identificaron patrones de conexión, direcciones IP de origen y destino, así como posibles intentos de acceso no autorizado. También se exploró cómo un atacante podría aprovechar información expuesta en el tráfico y la importancia de aplicar medidas de protección como cifrado y segmentación de red.</p>
+          <p><strong>Resultado:</strong> Se obtuvo un documento en PDF con capturas de pantalla y explicación de los paquetes analizados. Este resultado permitió reforzar el aprendizaje sobre el monitoreo de tráfico de red, la detección de anomalías y la prevención de ataques mediante el uso de herramientas de análisis como Wireshark.</p>
+          <a href="documentos/4.10AnalisisconWireshark_ArelyA.pdf" class="btn-evidencia">
+            Ver Evidencia
+          </a>
+
+
+          <div class="text-center">
+
+            <img src="img/actividad4.10.png"
+            class="img-fluid rounded shadow mb-3"
+            alt="Vista previa actividad 4.10"
+            style="width: 300px;">
+
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Reflexión -->
+    <section id="reflexion" class="my-5">
+      <div class="alert alert-info">
+        <h4>Reflexión Final</h4>
+        <p>Las prácticas de esta unidad me ayudaron a comprender mejor la importancia de la seguridad informática en diferentes escenarios. Al trabajar con ejercicios como la escalada de privilegios, la inyección SQL, el hardening de Apache2, el uso de Google Dorks, el reto Bandit y el análisis de tráfico con Wireshark, pude ver de forma práctica cómo se aprovechan las vulnerabilidades y qué medidas se pueden aplicar para prevenirlas. También aprendí que la seguridad no depende solo de herramientas, sino de políticas claras y buenas prácticas de administración. En conjunto, esta unidad me dejó una visión más completa de cómo proteger sistemas y aplicaciones en la nube frente a amenazas reales</p>
+      </div>
+    </section>
+  </div>
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p>Portafolio de Evidencias - Arely Arenas 2026</p>
+  </footer>
+ 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js">
+</script> 
+</body> 
+</html>

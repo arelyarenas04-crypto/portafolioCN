@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Portafolio | Computo en la Nube</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Paytone+One&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+
+    *{
+      font-family: 'Outfit', sans-serif;
+    }
+
+    body{
+      background-color: #0b1120;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    h1{
+      font-family: 'Paytone One', sans-serif;
+    }
+
+    .navbar{
+      background: rgba(10,10,20,0.85);
+      backdrop-filter: blur(10px);
+      padding: 15px 0;
+    }
+
+    .navbar-brand{
+      font-weight: 700;
+      font-size: 1.4rem;
+      color: #ffffff;
+    }
+
+    .nav-link{
+      color: #d1d5db !important;
+      margin-left: 15px;
+      transition: 0.3s;
+    }
+
+    .nav-link:hover{
+      color: #4f9cff !important;
+    }
+
+
+    .hero{
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      background:
+      linear-gradient(rgba(8,15,35,0.8), rgba(8,15,35,0.9)),
+      url('https://static-blog.onlyoffice.com/wp-content/uploads/2023/12/18135716/Cloud-computing-scaled.jpg');
+      background-size: cover;
+      background-position: center;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h1{
+      font-size: 4rem;
+      margin-bottom: 20px;
+    }
+
+    .hero p{
+      color: #d1d5db;
+      max-width: 800px;
+      margin: auto;
+      font-size: 1.1rem;
+    }
+
+    .hero img{
+      width: 180px;
+      margin-top: 30px;
+      border-radius: 20px;
+      box-shadow: 0px 10px 30px rgba(0,0,0,0.4);
+    }
+
+    .btn-custom{
+      background: linear-gradient(90deg,#2563eb,#4f46e5);
+      color: white;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 50px;
+      font-weight: 600;
+      transition: 0.3s;
+      text-decoration: none;
+    }
+
+    .btn-custom:hover{
+      transform: translateY(-3px);
+      box-shadow: 0px 10px 20px rgba(37,99,235,0.4);
+    }
+
+    /* secciones */
+
+    .section-title{
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-title h2{
+      font-size: 2.5rem;
+      font-weight: 700;
+    }
+
+    .section-title p{
+      color: #9ca3af;
+    }
+
+    .portfolio-card{
+      background: #111827;
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 25px;
+      padding: 30px;
+      transition: 0.4s;
+      height: 100%;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .portfolio-card:hover{
+      transform: translateY(-10px);
+      box-shadow: 0px 20px 40px rgba(0,0,0,0.4);
+      border-color: #2563eb;
+    }
+
+    .portfolio-card h4{
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .portfolio-card p{
+      color: #d1d5db;
+    }
+
+    .portfolio-card ul{
+      padding-left: 18px;
+      color: #cbd5e1;
+    }
+
+    .portfolio-card li{
+      margin-bottom: 8px;
+    }
+
+    .card-icon{
+      font-size: 3rem;
+      color: #4f9cff;
+      margin-bottom: 20px;
+    }
+    .about-section{
+      background: #111827;
+      border-radius: 25px;
+      padding: 50px;
+      margin-top: 50px;
+    }
+
+    .about-section h3{
+      font-weight: 700;
+    }
+
+    footer{
+      margin-top: 80px;
+      padding: 30px;
+      text-align: center;
+      color: #9ca3af;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+
+    @media(max-width:768px){
+
+      .hero h1{
+        font-size: 2.5rem;
+      }
+
+      .hero p{
+        font-size: 1rem;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+
+      <a class="navbar-brand" href="#">
+        ☁ Portafolio de Evidencias
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+
+        <ul class="navbar-nav ms-auto">
+
+          <li class="nav-item">
+            <a class="nav-link" href="#inicio">Inicio</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#evidencias">Evidencias</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#about">Acerca de mí</a>
+          </li>
+
+        </ul>
+
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero" id="inicio">
+
+    <div class="container">
+
+      <h1>Instituto Tecnológico de Saltillo</h1>
+
+      <img src="img/tecLogo.jpeg" alt="Logo Tec">
+      <p></p>
+
+      <h2>Portafolio de Evidencias</h2>
+
+      <h3 class="mb-4">Computo en la Nube</h3>
+
+      <p>
+        Sitio web desarrollado para presentar las evidencias, prácticas,
+        investigaciones y proyectos realizados durante el curso de
+        Computo en la Nube
+      </p>
+
+      <div class="mt-5">
+        <a href="#evidencias" class="btn-custom">
+          Ver Evidencias
+        </a>
+      </div>
+
+      
+
+    </div>
+
+  </section>
+  <section id="evidencias" class="container py-5">
+
+    <div class="section-title">
+      <h2>Unidades</h2>
+      <p>Evidencias desarrolladas durante el semestre</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-6">
+
+        <div class="portfolio-card">
+
+          <div class="card-icon">
+            <i class="bi bi-cloud"></i>
+          </div>
+
+          <h4>Unidad 1</h4>
+
+          <p><strong>Introducción y fundamentos de computo en la nube</strong></p>
+
+          <ul>
+            <li>Actividad 1.1 Arquitectura de red de computadoras</li> 
+              <li>Actividad 1.2 Sintesis de las caracteristicas de concepto de computo en la nube</li>
+              <li>Actividad 1.3 Ventajas, Desventajas y riesgos del computo en la nube</li>
+              <li>Actividad 1.4 Mapa mental de los elementos del computo en la nube</li>
+
+          </ul>
+          <a href="unidad1.html" class="btn-custom">
+            Ver más
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- UNIDAD 2 -->
+
+      <div class="col-lg-6">
+
+        <div class="portfolio-card">
+
+          <div class="card-icon">
+            <i class="bi bi-hdd-network"></i>
+          </div>
+
+          <h4>Unidad 2</h4>
+
+          <p><strong>Arquitectura de la nube</strong></p>
+
+          <ul>
+            <li>Actividad 2.1 Explorar la plataforma AWS</li> 
+              <li>Actividad 2.2 Explorar plataforma de Google Cloud</li>
+              <li>Actividad 2.3 Actividad Github</li>
+          </ul> 
+
+          <a href="unidad2.html" class="btn-custom">
+            Ver más
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="col-lg-6">
+
+        <div class="portfolio-card">
+
+          <div class="card-icon">
+            <i class="bi bi-code-slash"></i>
+          </div>
+
+          <h4>Unidad 3</h4>
+
+          <p><strong>Consideraciones para el desarrollo</strong></p>
+<ul>
+            <li>Actividad 3.1 Sinopsis de los microservicios y flujo devops</p> 
+
+</ul>
+
+          <a href="unidad3.html" class="btn-custom">
+            Ver más
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="col-lg-6">
+
+        <div class="portfolio-card">
+
+          <div class="card-icon">
+            <i class="bi bi-shield-lock"></i>
+          </div>
+
+          <h4>Unidad 4</h4>
+
+          <p><strong>Seguridad</strong></p>
+
+          <ul>
+            <li>Actividad 4.1 Practica de seguridad informatica escalada de privilegios</li>
+            <li>Actividad 4.2 Demostrar la inyeccion SQL</li>
+            <li>Actividad 4.3 Seguridad (hardening) en servidor web Apache 2</li>
+            <li>Actividad 4.5 Comandos Dorks de Google</li>
+            <li>Actividad 4.6 Lluvia de conceptos de los aspectos de la ciberseguridad en la nube</li>
+            <li>Actividad 4.7 Encontrar la contraseña (overthwire)</li>
+            <li>Actividad 4.8 Amenazar y riesgos en computo en la nube</li>
+            <li>Actividad 4.9 Politicas de ciberseguridad en CN</li>
+            <li>Actividad 4.10 Analisis de trafico de red con Wireshark para la prevencion de ataques</li> 
+          </ul>
+
+          <a href="unidad4.html" class="btn-custom">
+            Ver más
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- UNIDAD 5 -->
+
+      <div class="col-lg-12">
+
+        <div class="portfolio-card">
+
+          <div class="card-icon">
+            <i class="bi bi-server"></i>
+          </div>
+
+          <h4>Unidad 5</h4>
+
+          <p><strong>Diseño y desarrollo de aplicaciones en la nube</strong></p>
+
+          <ul>
+            <li>Arquitectura de red en la nube</li>
+            <li>Docker</li>
+            <li>Máquinas virtuales</li>
+            <li>Entorno LAMP</li>
+            <li>CRUD en la nube</li>
+            <li>Migración a servicios administrados</li>
+          </ul>
+
+          <a href="unidad5.html" class="btn-custom">
+            Ver más
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+
+  <section id="about" class="container">
+
+    <div class="about-section">
+
+      <div class="row align-items-center">
+
+        <div class="col-md-8">
+
+          <h2 class="mb-4">Acerca de mí</h2>
+
+          <h3>Arely Monserrat Mariscal Arenas</h3>
+
+          <p class="mt-3">
+            Estudiante de Ingeniería en Sistemas Computacionales
+            en el Instituto Tecnológico de Saltillo.
+          </p>
+
+          <p><strong>Número de control:</strong> 21051461</p>
+
+          <p><strong>Materia:</strong> Computo en la Nube</p>
+
+        </div>
+
+        <div class="col-md-4 text-center">
+
+          <i class="bi bi-person-circle" style="font-size: 9rem; color:#4f9cff;"></i>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+
+    <p>
+      Portafolio de Evidencias 2026 | Instituto Tecnológico de Saltillo | Arely Arenas
+    </p>
+
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Unidad 2</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&family=Paytone+One&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Estilos -->
+  <style>
+
+    body{
+      background-color: #f4f7fb;
+      font-family: 'Outfit', sans-serif;
+    }
+
+    h1{
+      font-family: 'Paytone One', sans-serif;
+      color: white;
+    }
+
+    h2,h3,h4{
+      font-family: 'Outfit', sans-serif;
+      font-weight: 600;
+    }
+
+    .encabezado{
+      background: linear-gradient(135deg,#198754,#4fc48d);
+      color: white;
+      padding: 40px;
+      border-radius: 0px 0px 25px 25px;
+      margin-bottom: 40px;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .card{
+      border: none;
+      border-radius: 15px;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover{
+      transform: translateY(-5px);
+    }
+
+    .card-body{
+      padding: 25px;
+    }
+
+    .btn-evidencia{
+      background-color: #198754;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 10px;
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .btn-evidencia:hover{
+      background-color: #B21E10;
+      color: white;
+    }
+
+    footer{
+      margin-top: 40px;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+    <div class="container">
+
+      <a class="navbar-brand" href="#">
+        Unidad 2
+      </a>
+
+      <div>
+
+        <a href="index.html" class="btn btn-outline-light btn-sm">
+          Regresar al inicio
+        </a>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+  <!-- Encabezado -->
+
+  <header class="encabezado text-center">
+
+    <h1>Instituto Tecnológico de Saltillo</h1>
+
+    <h2 class="mt-4">Computo en la Nube</h2>
+
+    <h2>Unidad 2</h2>
+
+    <h3>Arquitectura de la nube</h3>
+
+    <p class="mt-3">
+      Portafolio de evidencias de la materia de Computo en la Nube
+    </p>
+
+  </header>
+
+  <div class="container">
+
+    <!-- Actividad 2.1 -->
+
+    <section id="actividad2.1" class="mb-4">
+
+      <div class="card">
+
+        <div class="card-header bg-primary text-white">
+
+          Actividad 2.1 Explorar la plataforma AWS
+
+        </div>
+
+        <div class="card-body">
+
+          <p>
+            <strong>Descripción:</strong>
+            Se realizó una exploración conceptual de la plataforma Amazon Web Services (AWS) para identificar sus principales componentes y servicios. Se revisaron la consola de administración, las regiones y zonas de disponibilidad, los servicios de cómputo como EC2 y Auto Scaling, los servicios de almacenamiento como S3, EBS y Glacier, así como aspectos de red (VPC, subredes, direcciones IP y grupos de seguridad). También se analizaron servicios de seguridad e identidad (IAM), bases de datos (RDS y DynamoDB), monitoreo con CloudWatch y el modelo de costos de pago por uso.
+          </p>
+
+          <p>
+            <strong>Resultado:</strong>
+            Se obtuvo un archivo en PDF con la síntesis de los servicios y conceptos más importantes de AWS, organizado por categorías, esto me permitió comprender como se relacionan los distintos servicios con los modelos de cómputo en la nube (IaaS, PaaS y SaaS), reforzando el aprendizaje sobre la estructura y funcionamiento de una de las plataformas más utilizadas en la industria.
+          </p>
+
+          <a href="documentos/Tarea1_U2Explorar servicios AWS_ArelyA.pdf" class="btn-evidencia">
+            Ver Evidencia
+          </a>
+
+          <div class="text-center">
+
+            <img src="img/actividad2.1.png"
+            class="img-fluid rounded shadow mb-3"
+            alt="Vista previa actividad 2.1"
+            style="width: 300px;">
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Actividad 2.2 -->
+
+    <section id="actividad2.2" class="mb-4">
+
+      <div class="card">
+
+        <div class="card-header bg-success text-white">
+
+          Actividad 2.2 Explorar plataforma Google Cloud
+
+        </div>
+
+        <div class="card-body">
+
+          <p>
+            <strong>Descripción:</strong>
+            Se realizó una exploración de la plataforma Google Cloud para conocer sus principales servicios y componentes. Se revisaron la consola de administración, las regiones y zonas de disponibilidad, los servicios de cómputo como Compute Engine y App Engine, los servicios de almacenamiento como Cloud Storage y Persistent Disk, además de las opciones de red (VPC, subredes y balanceadores de carga). También se analizaron servicios de seguridad e identidad (IAM), bases de datos como Cloud SQL y Firestore, y herramientas de monitoreo como Stackdriver.
+          </p>
+
+          <p>
+            <strong>Resultado:</strong>
+            Se obtuvo un archivo en PDF con la síntesis de los servicios más importantes de Google Cloud, organizado por categorías con esto pude reforzar el aprendizaje sobre cómo se estructura y funciona esta plataforma, y cómo sus servicios se relacionan con los modelos de cómputo en la nube (IaaS, PaaS y SaaS).
+          </p>
+
+          <a href="documentos/TareaU2_2_GCP_Arely_Arenas.pdf" class="btn-evidencia">
+            Ver Evidencia
+          </a>
+
+          <div class="text-center">
+
+            <img src="img/actividad2.2.png"
+            class="img-fluid rounded shadow mb-3"
+            alt="Vista previa actividad 2.2"
+            style="width: 300px;">
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Actividad 2.3 -->
+
+    <section id="actividad2.3" class="mb-4">
+
+      <div class="card">
+
+        <div class="card-header bg-warning text-dark">
+
+          Actividad 2.3 Actividad GitHub
+
+        </div>
+
+        <div class="card-body">
+
+          <p>
+            <strong>Descripción:</strong>
+            Se exploró la plataforma GitHub creando una cuenta y navegando por sus principales funciones. Se trabajó con repositorios públicos y privados, se creó el primer repositorio y se subió un archivo desde la computadora. También se practicó el uso de commits con mensajes claros, la clonación de repositorios al equipo local, el uso de pull requests en proyectos colaborativos y la gestión de issues para organizar tareas. Además, se revisó cómo configurar GitHub Pages para publicar un sitio web sencillo y se exploraron secciones como Insights y GitHub Actions.
+          </p>
+
+          <p>
+            <strong>Resultado:</strong>
+            Se obtuvo un archivo en PDF con las respuestas a las preguntas planteadas, donde se documenta la experiencia de uso de GitHub y sus principales funciones.
+          </p>
+
+          <a href="documentos/T2.3_Explorar Github.pdf" class="btn-evidencia">
+            Ver Evidencia
+          </a>
+
+          <div class="text-center">
+
+            <img src="img/actividad2.3.png"
+            class="img-fluid rounded shadow mb-3"
+            alt="Vista previa actividad 2.3"
+            style="width: 300px;">
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Actividad 2.4 -->
+
+    <section id="actividad2.4" class="mb-4">
+
+      <div class="card">
+
+        <div class="card-header bg-dark text-white">
+
+          Actividad 2.4 Explorar plataforma MS Azure
+
+        </div>
+
+        <div class="card-body">
+
+          <p>
+            <strong>Descripción:</strong>
+            Se exploró la plataforma Microsoft Azure para conocer sus principales servicios y componentes. Se revisaron la consola de administración, las regiones y zonas de disponibilidad, los servicios de cómputo como máquinas virtuales y App Services, los servicios de almacenamiento como Blob Storage y discos administrados, además de las opciones de red (VNet, subredes y balanceadores de carga). También se analizaron servicios de seguridad e identidad (Azure Active Directory), bases de datos como SQL Database y Cosmos DB, y herramientas de monitoreo como Azure Monitor.
+          </p>
+
+          <p>
+            <strong>Resultado:</strong>
+            Se obtuvo un archivo en PDF con la síntesis de los servicios más importantes de Azure, organizado por categorías.
+          </p>
+
+          <a href="documentos/T_2.4_ExploracionMicrosoftAzure_ArelyArenas.pdf" class="btn-evidencia">
+            Ver Evidencia
+          </a>
+
+          <div class="text-center">
+
+            <img src="img/actividad2.4.png"
+            class="img-fluid rounded shadow mb-3"
+            alt="Vista previa actividad 2.4"
+            style="width: 300px;">
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Reflexión -->
+
+    <section id="reflexion" class="my-5">
+
+      <div class="alert alert-success shadow">
+
+        <h4>
+          <i class="bi bi-lightbulb-fill"></i>
+          Reflexión Final
+        </h4>
+
+        <p>
+          Las actividades de esta unidad me ayudaron a conocer y comparar diferentes plataformas de cómputo en la nube como AWS, Google Cloud, GitHub y Microsoft Azure.
+        </p>
+
+        <p>
+          Al explorar sus servicios pude ver que aunque cada una tiene sus propias herramientas y formas de trabajar, todas buscan facilitar el desarrollo, almacenamiento y seguridad de aplicaciones, una de las cosas importantes que pude ver despues de esta unidad es como estas plataformas se relacionan con los modelos de servicio en la nube y cómo se aplican en proyectos reales.
+        </p>
+
+      </div>
+
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+
+  <footer class="bg-dark text-white text-center py-3">
+
+    <p>
+      Portafolio de Evidencias - Arely Arenas 2026
+    </p>
+
+  </footer>
+
+  <!-- Bootstrap JS -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
